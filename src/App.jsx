@@ -5,6 +5,7 @@ import BookOrder from "./components/BookOrder/BookOrder";
 import CardsControlled from "./components/Cards/CardsControlled";
 import CardsUncontrolled from "./components/Cards/CardsUncontrolled";
 import Timer from "./components/Timer/Timer";
+import Quotes from "./components/Quotes/Quotes";
 
 const initialCards = [
   { id: 1, title: "Яблоко", description: "Вкусный и полезный фрукт" },
@@ -26,6 +27,7 @@ function App() {
       <CardsControlled cards={initialCards} />
       <CardsUncontrolled cards={initialCards} />
       <Timer />
+      <Quotes />
     </>
   );
 }
