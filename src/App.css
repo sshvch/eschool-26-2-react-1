@@ -1,0 +1,13 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px;
+}
+
+.cards > div {
+  flex: 1 1 200px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
